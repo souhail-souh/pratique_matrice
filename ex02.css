@@ -4,3 +4,9 @@ input:valid {
 input:invalid {
  border: 2px solid red;
 }
+input:in-range { font-weight: bold; }
+input:out-of-range {
+ color: red;
+ outline: 2px solid orange;
+}
+
