@@ -3,3 +3,5 @@
 }
 input:enabled { border: 2px solid blue; }
 input:disabled { background-color: #f8d7da; }
+input:read-write { background-color: #eaffea; }
+input:read-only { background-color: #e0e0e0; }
