@@ -1,6 +1,5 @@
- *{
- margin: 0;
- padding: 0;
- font-family: Arial, sans-serif;
+ input:checked {
+ outline: 2px solid green;
 }
-body { padding: 25px; }
+input:enabled { border: 2px solid blue; }
+input:disabled { background-color: #f8d7da; }
