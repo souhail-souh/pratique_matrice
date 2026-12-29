@@ -1,4 +1,7 @@
-.checked {
-  border: solid;
-  background-color: 
+input:checked {
+ outline: 4px solid; 
+  color: yellow;
+}
+input:required {
+  border: 2px soled red;
 }
