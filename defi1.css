@@ -5,10 +5,10 @@ input:checked {
 input:disabled { background-color: #f8d7da; }
 
 input:required { border: 3px solid red; }
-input:enabled {
- border: 3px solid blue;
-}
+input:read-only { background-color: gray; }
 input:readonly {
   background-color: gray;
 }
+input:in-range{background-color: pink;
+              color: red;}
 
