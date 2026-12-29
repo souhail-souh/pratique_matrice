@@ -2,6 +2,5 @@ input:checked {
  outline: 4px solid; 
   color: yellow;
 }
-input:required {
-  border: 2px soled red;
-}
+
+input:required { border: 2px solid red; }
