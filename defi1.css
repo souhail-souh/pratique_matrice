@@ -2,5 +2,13 @@ input:checked {
  outline: 4px solid; 
   color: yellow;
 }
+input:disabled { background-color: #f8d7da; }
 
-input:required { border: 2px solid red; }
+input:required { border: 3px solid red; }
+input:enabled {
+ border: 3px solid blue;
+}
+input:readonly {
+  background-color: gray;
+}
+
