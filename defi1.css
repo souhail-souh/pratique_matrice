@@ -3,12 +3,15 @@ input:checked {
   color: yellow;
 }
 input:disabled { background-color: #f8d7da; }
+input:enabled{border: 3px solid blue;}
 
 input:required { border: 3px solid red; }
 input:read-only { background-color: gray; }
 input:readonly {
   background-color: gray;
 }
-input:in-range{background-color: pink;
+
+input:out-of-range{background-color: pink;
               color: red;}
+
 
